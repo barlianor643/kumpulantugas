@@ -54,15 +54,25 @@
     <div class="hero__deco hero__deco--4 hero__deco--star" aria-hidden="true">✦</div>
     <div class="hero__deco hero__deco--5 hero__deco--zigzag" aria-hidden="true">〰</div>
 
-    <span class="hero__label">Kumpulan Tugas Saya</span>
+    <div class="hero__inner">
+      <div class="hero__content">
+        <span class="hero__label">Kumpulan Tugas Saya</span>
 
-    <h1 class="hero__title">
-      FOLDER <span>TUGAS</span> SAYA
-    </h1>
+        <h1 class="hero__title">
+          FOLDER <span>TUGAS</span> SAYA
+        </h1>
 
-    <p class="hero__name">Barlianor</p>
+        <p class="hero__name">Barlianor</p>
 
-    <span class="hero__badge">✦ 2026 ✦</span>
+        <span class="hero__badge">✦ 2026 ✦</span>
+      </div>
+
+      <div class="hero__photo-wrap">
+        <figure class="hero__photo">
+          <img src="<?= base_url('images/home/foto1.png') ?>" alt="Foto Barlianor">
+        </figure>
+      </div>
+    </div>
   </section>
 
   <!-- ═══ MARQUEE STRIP (BOTTOM) ═══ -->
