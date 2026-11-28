@@ -110,7 +110,7 @@
           <span class="folder-card__number" aria-hidden="true">02</span>
           <span class="folder-card__badge">✦ Aktif</span>
           <h3 class="folder-card__title">Tugas 2</h3>
-          <p class="folder-card__desc">Demografi, data bank, dan data transaksi keuangan.</p>
+          <p class="folder-card__desc">Google Form dan spreadsheet response data.</p>
           <a href="<?= base_url('tugas2') ?>" class="folder-card__btn" aria-label="Buka folder tugas 2">
             Buka Folder →
           </a>
@@ -121,7 +121,7 @@
           <span class="folder-card__number" aria-hidden="true">03</span>
           <span class="folder-card__badge">✦ Aktif</span>
           <h3 class="folder-card__title">Tugas 3</h3>
-          <p class="folder-card__desc">Google Form interaktif dan sub-folder tugas lainnya.</p>
+          <p class="folder-card__desc">Google Form dan spreadsheet response data.</p>
           <a href="<?= base_url('tugas3') ?>" class="folder-card__btn" aria-label="Buka folder tugas 3">
             Buka Folder →
           </a>
@@ -145,8 +145,7 @@
           <span class="folder-card__badge">✦ Aktif</span>
           <h3 class="folder-card__title">Tugas Akhir</h3>
           <p class="folder-card__desc">Data individu tugas akhir — rangkuman akhir semester.</p>
-          <a href="<?= base_url('tugas-akhir') ?>" class="folder-card__btn"
-            aria-label="Buka folder tugas akhir">
+          <a href="<?= base_url('tugas-akhir') ?>" class="folder-card__btn" aria-label="Buka folder tugas akhir">
             Buka Folder →
           </a>
         </article>
