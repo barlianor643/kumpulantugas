@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Tugas 4 — Sajian Data dalam bentuk tabel dan visualisasi. Portofolio Barlianor.">
+  <meta name="description" content="Tugas 4 — Buku Tamu Kelompok, Agenda Surat, Notulen Rapat, Spreadsheet, dan Data Studio. Portofolio Barlianor.">
   <title>Tugas 4 — Portofolio Tugas</title>
   <link rel="stylesheet" href="<?= base_url('css/style.css') ?>">
 </head>
@@ -30,7 +30,7 @@
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee__inner">
-      PORTOFOLIO TUGAS &bull; 2026 &bull; BANJARBARU &bull; BARLIANOR &bull; KUMPULAN TUGAS &bull; PORTOFOLIO TUGAS &bull; 2026 &bull; BANJARBARU &bull; BARLIANOR &bull; KUMPULAN TUGAS &bull;
+      TUGAS 4 &bull; BUKU TAMU &bull; AGENDA SURAT &bull; NOTULEN RAPAT &bull; SPREADSHEET &bull; DATA STUDIO &bull; BARLIANOR &bull; PORTOFOLIO 2026 &bull; TUGAS 4 &bull; BUKU TAMU &bull; AGENDA SURAT &bull; NOTULEN RAPAT &bull;
     </div>
   </div>
 
@@ -38,69 +38,85 @@
     <div class="page-header">
       <a href="<?= base_url('/') ?>" class="back-btn" aria-label="Kembali ke halaman utama">← Kembali ke Folder</a>
       <h1 class="page-header__title">Tugas 4</h1>
-      <p class="page-header__subtitle">Sajian Data</p>
+      <p class="page-header__subtitle">Formulir Administrasi, Spreadsheet &amp; Data Studio</p>
     </div>
 
     <div class="content-section">
 
-      <!-- ── TABEL DATA ── -->
-      <section class="content-card reveal" aria-label="Tabel data">
-        <span class="content-card__label content-card__label--green">📊 Tabel Data</span>
-        <h2 class="content-card__title">Data Statistik</h2>
-        <div class="table-wrapper">
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>No</th>
-                <th>Kategori</th>
-                <th>Nilai 2024</th>
-                <th>Nilai 2025</th>
-                <th>Perubahan (%)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td>1</td><td>Pendapatan Daerah</td><td>Rp 450 M</td><td>Rp 520 M</td><td>+15.6%</td></tr>
-              <tr><td>2</td><td>Jumlah Penduduk</td><td>265.000</td><td>272.000</td><td>+2.6%</td></tr>
-              <tr><td>3</td><td>Tingkat Pendidikan</td><td>78.5%</td><td>82.3%</td><td>+4.8%</td></tr>
-              <tr><td>4</td><td>Angka Pengangguran</td><td>6.2%</td><td>5.1%</td><td>-1.1%</td></tr>
-              <tr><td>5</td><td>Investasi Masuk</td><td>Rp 120 M</td><td>Rp 185 M</td><td>+54.2%</td></tr>
-            </tbody>
-          </table>
+      <!-- ── SEKSI 1: 3 GOOGLE FORM SEJAJAR HORIZONTAL ── -->
+      <section class="content-card reveal reveal-delay-1" aria-labelledby="section-forms">
+        <span class="content-card__label content-card__label--green">Google Form</span>
+        <h2 class="content-card__title" id="section-forms">Formulir Tugas 4</h2>
+
+        <div class="form-grid-3">
+          <!-- Form 1: Buku Tamu Kelompok -->
+          <div class="form-grid-3__item">
+            <h3 class="form-grid-3__title">Buku Tamu Kelompok</h3>
+            <div class="form-embed">
+              <iframe
+                src="https://docs.google.com/forms/d/e/1FAIpQLSehdi1TF_CBCgmTb0beDG_qSSl6VgMkr6RezYVSHzO1_mAZ6w/viewform?embedded=true"
+                title="Form Buku Tamu Kelompok"
+                loading="lazy">
+                Memuat formulir…
+              </iframe>
+            </div>
+            <a href="https://forms.gle/hvvmCmrqERMfzTms7" target="_blank" rel="noopener noreferrer" class="folder-card__btn">
+              Buka Form ↗
+            </a>
+          </div>
+
+          <!-- Form 2: Agenda Surat -->
+          <div class="form-grid-3__item">
+            <h3 class="form-grid-3__title">Agenda Surat</h3>
+            <div class="form-embed">
+              <iframe
+                src="https://docs.google.com/forms/d/e/1FAIpQLSfyf9_Co-cE4bEXTxC5rCa1a5p-GKFawhSj_EpU9-ejYO4bAQ/viewform?embedded=true"
+                title="Form Agenda Surat"
+                loading="lazy">
+                Memuat formulir…
+              </iframe>
+            </div>
+            <a href="https://forms.gle/KrpiBdKwNTduZVze6" target="_blank" rel="noopener noreferrer" class="folder-card__btn">
+              Buka Form ↗
+            </a>
+          </div>
+
+          <!-- Form 3: Notulen Rapat -->
+          <div class="form-grid-3__item">
+            <h3 class="form-grid-3__title">Notulen Rapat</h3>
+            <div class="form-embed">
+              <iframe
+                src="https://docs.google.com/forms/d/e/1FAIpQLScBMntX_YoYqvRK1M17wfVZ6d_2WN9phfPWU4k4IUqSQwVg2g/viewform?embedded=true"
+                title="Form Notulen Rapat"
+                loading="lazy">
+                Memuat formulir…
+              </iframe>
+            </div>
+            <a href="https://forms.gle/ceMuwm7gDMfE5JEfA" target="_blank" rel="noopener noreferrer" class="folder-card__btn">
+              Buka Form ↗
+            </a>
+          </div>
         </div>
       </section>
 
-      <!-- ── VISUALISASI DATA ── -->
-      <section class="content-card reveal" aria-label="Visualisasi data">
-        <span class="content-card__label content-card__label--yellow">📈 Visualisasi</span>
-        <h2 class="content-card__title">Visualisasi Data</h2>
+      <!-- ── SEKSI 2: PLACEHOLDER SPREADSHEET ── -->
+      <section class="content-card reveal reveal-delay-2" aria-labelledby="section-spreadsheet">
+        <span class="content-card__label content-card__label--blue">Spreadsheet</span>
+        <h2 class="content-card__title" id="section-spreadsheet">Spreadsheet Response</h2>
         <div class="chart-placeholder">
           <div class="chart-placeholder__icon">📊</div>
-          <p class="chart-placeholder__text">Grafik Batang — Tambahkan chart di sini</p>
+          <p class="chart-placeholder__text">Placeholder Spreadsheet — Tambahkan link embed Google Sheets di sini</p>
         </div>
-        <div class="chart-placeholder">
-          <div class="chart-placeholder__icon">📈</div>
-          <p class="chart-placeholder__text">Grafik Garis — Tambahkan chart di sini</p>
-        </div>
-        <p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--dark); margin-top: 0.75rem;">
-          Anda bisa menggunakan library seperti Chart.js atau memasukkan gambar grafik di sini.
-        </p>
       </section>
 
-      <!-- ── RINGKASAN ── -->
-      <section class="content-card reveal" aria-label="Ringkasan">
-        <span class="content-card__label content-card__label--blue">📋 Ringkasan</span>
-        <h2 class="content-card__title">Ringkasan Data</h2>
-        <p style="line-height: 1.8; margin-bottom: 1rem;">
-          Berdasarkan data yang dikumpulkan, terdapat beberapa temuan penting yang dapat
-          digunakan sebagai dasar analisis lebih lanjut. Data menunjukkan tren positif
-          pada sebagian besar indikator yang diamati.
-        </p>
-        <ul style="list-style: disc; padding-left: 1.5rem; line-height: 2;">
-          <li><strong>Pendapatan daerah</strong> meningkat sebesar 15.6% dibanding tahun sebelumnya.</li>
-          <li><strong>Tingkat pendidikan</strong> mengalami peningkatan signifikan sebesar 4.8%.</li>
-          <li><strong>Angka pengangguran</strong> berhasil ditekan turun 1.1%.</li>
-          <li><strong>Investasi masuk</strong> melonjak lebih dari 54%, menunjukkan iklim usaha yang kondusif.</li>
-        </ul>
+      <!-- ── SEKSI 3: PLACEHOLDER DATA STUDIO ── -->
+      <section class="content-card reveal reveal-delay-3" aria-labelledby="section-datastudio">
+        <span class="content-card__label content-card__label--yellow">Data Studio</span>
+        <h2 class="content-card__title" id="section-datastudio">Analisis Data — Data Studio</h2>
+        <div class="chart-placeholder">
+          <div class="chart-placeholder__icon">📈</div>
+          <p class="chart-placeholder__text">Placeholder Data Studio — Tambahkan link embed Looker / Data Studio di sini</p>
+        </div>
       </section>
 
     </div>
