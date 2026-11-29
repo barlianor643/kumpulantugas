@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Tugas 4 — Buku Tamu Kelompok, Agenda Surat, Notulen Rapat, Spreadsheet, dan Data Studio. Portofolio Barlianor.">
+  <meta name="description"
+    content="Tugas 4 — Buku Tamu Kelompok, Agenda Surat, Notulen Rapat, Spreadsheet, dan Data Studio. Portofolio Barlianor.">
   <title>Tugas 4 — Portofolio Tugas</title>
   <link rel="stylesheet" href="<?= base_url('css/style.css') ?>">
 </head>
+
 <body>
 
   <header>
@@ -18,7 +21,8 @@
       <div class="nav-overlay" aria-hidden="true"></div>
       <ul class="navbar__links" id="navLinks" role="menubar">
         <li role="none"><a href="<?= base_url('/') ?>" class="navbar__link" role="menuitem">Beranda</a></li>
-        <li role="none"><a href="<?= base_url('/#folder-section') ?>" class="navbar__link" role="menuitem">Folder</a></li>
+        <li role="none"><a href="<?= base_url('/#folder-section') ?>" class="navbar__link" role="menuitem">Folder</a>
+        </li>
       </ul>
       <button class="hamburger" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navLinks">
         <span class="hamburger__line"></span>
@@ -30,7 +34,8 @@
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee__inner">
-      TUGAS 4 &bull; BUKU TAMU &bull; AGENDA SURAT &bull; NOTULEN RAPAT &bull; SPREADSHEET &bull; DATA STUDIO &bull; BARLIANOR &bull; PORTOFOLIO 2026 &bull; TUGAS 4 &bull; BUKU TAMU &bull; AGENDA SURAT &bull; NOTULEN RAPAT &bull;
+      TUGAS 4 &bull; BUKU TAMU &bull; AGENDA SURAT &bull; NOTULEN RAPAT &bull; SPREADSHEET &bull; DATA STUDIO &bull;
+      BARLIANOR &bull; PORTOFOLIO 2026 &bull; TUGAS 4 &bull; BUKU TAMU &bull; AGENDA SURAT &bull; NOTULEN RAPAT &bull;
     </div>
   </div>
 
@@ -55,12 +60,12 @@
             <div class="form-embed">
               <iframe
                 src="https://docs.google.com/forms/d/e/1FAIpQLSehdi1TF_CBCgmTb0beDG_qSSl6VgMkr6RezYVSHzO1_mAZ6w/viewform?embedded=true"
-                title="Form Buku Tamu Kelompok"
-                loading="lazy">
+                title="Form Buku Tamu Kelompok" loading="lazy">
                 Memuat formulir…
               </iframe>
             </div>
-            <a href="https://forms.gle/hvvmCmrqERMfzTms7" target="_blank" rel="noopener noreferrer" class="folder-card__btn">
+            <a href="https://forms.gle/hvvmCmrqERMfzTms7" target="_blank" rel="noopener noreferrer"
+              class="folder-card__btn">
               Buka Form ↗
             </a>
           </div>
@@ -71,12 +76,12 @@
             <div class="form-embed">
               <iframe
                 src="https://docs.google.com/forms/d/e/1FAIpQLSfyf9_Co-cE4bEXTxC5rCa1a5p-GKFawhSj_EpU9-ejYO4bAQ/viewform?embedded=true"
-                title="Form Agenda Surat"
-                loading="lazy">
+                title="Form Agenda Surat" loading="lazy">
                 Memuat formulir…
               </iframe>
             </div>
-            <a href="https://forms.gle/KrpiBdKwNTduZVze6" target="_blank" rel="noopener noreferrer" class="folder-card__btn">
+            <a href="https://forms.gle/KrpiBdKwNTduZVze6" target="_blank" rel="noopener noreferrer"
+              class="folder-card__btn">
               Buka Form ↗
             </a>
           </div>
@@ -87,12 +92,12 @@
             <div class="form-embed">
               <iframe
                 src="https://docs.google.com/forms/d/e/1FAIpQLScBMntX_YoYqvRK1M17wfVZ6d_2WN9phfPWU4k4IUqSQwVg2g/viewform?embedded=true"
-                title="Form Notulen Rapat"
-                loading="lazy">
+                title="Form Notulen Rapat" loading="lazy">
                 Memuat formulir…
               </iframe>
             </div>
-            <a href="https://forms.gle/ceMuwm7gDMfE5JEfA" target="_blank" rel="noopener noreferrer" class="folder-card__btn">
+            <a href="https://forms.gle/ceMuwm7gDMfE5JEfA" target="_blank" rel="noopener noreferrer"
+              class="folder-card__btn">
               Buka Form ↗
             </a>
           </div>
@@ -115,7 +120,8 @@
         <h2 class="content-card__title" id="section-datastudio">Analisis Data — Data Studio</h2>
         <div class="chart-placeholder">
           <div class="chart-placeholder__icon">📈</div>
-          <p class="chart-placeholder__text">Placeholder Data Studio — Tambahkan link embed Looker / Data Studio di sini</p>
+          <p class="chart-placeholder__text">Placeholder Data Studio — Tambahkan link embed Looker / Data Studio di sini
+          </p>
         </div>
       </section>
 
@@ -131,4 +137,5 @@
 
   <script src="<?= base_url('js/main.js') ?>"></script>
 </body>
+
 </html>
