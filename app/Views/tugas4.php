@@ -104,25 +104,38 @@
         </div>
       </section>
 
-      <!-- ── SEKSI 2: PLACEHOLDER SPREADSHEET ── -->
+      <!-- ── SEKSI 2: SPREADSHEET RESPONSE ── -->
       <section class="content-card reveal reveal-delay-2" aria-labelledby="section-spreadsheet">
         <span class="content-card__label content-card__label--blue">Spreadsheet</span>
         <h2 class="content-card__title" id="section-spreadsheet">Spreadsheet Response</h2>
-        <div class="chart-placeholder">
-          <div class="chart-placeholder__icon">📊</div>
-          <p class="chart-placeholder__text">Placeholder Spreadsheet — Tambahkan link embed Google Sheets di sini</p>
+        <div class="form-embed">
+          <iframe src="https://docs.google.com/spreadsheets/d/1mWQRo1rwbLKTFl8EIO0aBYcxVe3_39hGtpbrhJaeuEI/preview"
+            title="Spreadsheet Response Tugas 4" loading="lazy">
+            Memuat spreadsheet…
+          </iframe>
         </div>
+        <a href="https://docs.google.com/spreadsheets/d/1mWQRo1rwbLKTFl8EIO0aBYcxVe3_39hGtpbrhJaeuEI/edit?usp=sharing"
+          target="_blank" rel="noopener noreferrer" class="folder-card__btn">
+          Buka Spreadsheet ↗
+        </a>
       </section>
 
-      <!-- ── SEKSI 3: PLACEHOLDER DATA STUDIO ── -->
+      <!-- ── SEKSI 3: ANALISIS DATA (DATA STUDIO / LOOKER STUDIO) ── -->
       <section class="content-card reveal reveal-delay-3" aria-labelledby="section-datastudio">
         <span class="content-card__label content-card__label--yellow">Data Studio</span>
         <h2 class="content-card__title" id="section-datastudio">Analisis Data — Data Studio</h2>
-        <div class="chart-placeholder">
-          <div class="chart-placeholder__icon">📈</div>
-          <p class="chart-placeholder__text">Placeholder Data Studio — Tambahkan link embed Looker / Data Studio di sini
-          </p>
-        </div>
+          <div class="form-embed">
+            <iframe src="https://lookerstudio.google.com/embed/reporting/99b298df-6ed2-41d4-8dea-a968dc00565c"
+              title="Analisis Data Data Studio Tugas 4" allowfullscreen
+              sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
+              loading="lazy">
+              Memuat laporan Data Studio…
+            </iframe>
+          </div>
+          <a href="https://datastudio.google.com/reporting/99b298df-6ed2-41d4-8dea-a968dc00565c" target="_blank"
+            rel="noopener noreferrer" class="folder-card__btn">
+            Buka Data Studio ↗
+          </a>
       </section>
 
     </div>
